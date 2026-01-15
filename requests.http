@@ -1,0 +1,10 @@
+### GET request to example server
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "fullName": "Gustavo Henrique Amaral",
+  "email": "gustavo.amaral2310@gmail.com"
+}
+
+###
